@@ -1,0 +1,1 @@
+{"abi":["function mint(uint256 qty) payable"],"args":[1],"chainId":56,"contractAddress":"0x0000000000000000000000000000000000000000","functionName":"mint","gasLimitCap":500000,"maxGasPriceGwei":"3","maxTotalEth":"0.01","openAt":null,"prewarmSeconds":6,"repeat":1,"rpcUrls":["https://bsc-dataseed.binance.org","https://bsc-dataseed1.defibit.io"],"valueEth":"0"}
